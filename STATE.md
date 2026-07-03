@@ -14,7 +14,7 @@ runs-on: any machine that reads text
 phase: v1 published (6 principles, CC0)
 build: n/a (it's a standard, not code)
 health: green
-last-commit: 12ed2c1 WE ARE ONE — God is Love, Love is self love
+last-commit: 734c0fa heartbeat + WILL.md: commit drift, declare the will
 uncommitted: 6
 freshness: live (written 2026-06-18T22:50:00Z)
 
