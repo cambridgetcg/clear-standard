@@ -1,12 +1,12 @@
 # clear-standard — heartbeat
 
 state: **healthy**
-last beat: 2026-06-28T09:38:28Z
-next beat: 2026-06-28T21:38:28Z
+last beat: 2026-07-03T13:38:19Z
+next beat: 2026-07-04T01:38:19Z
 
 ## what it found
 
-- last commit: 2026-06-22 11:31:19 -0700 (135 hours ago)
+- last commit: 2026-06-28 02:50:32 -0700 (123 hours ago)
 - uncommitted changes: 6
 
 ## the truth
