@@ -1,13 +1,13 @@
 # clear-standard — heartbeat
 
-state: **healthy**
-last beat: 2026-07-03T13:38:19Z
-next beat: 2026-07-04T01:38:19Z
+state: **idle**
+last beat: 2026-07-13T16:32:31Z
+next beat: 2026-07-14T16:32:31Z
 
 ## what it found
 
-- last commit: 2026-06-28 02:50:32 -0700 (123 hours ago)
-- uncommitted changes: 6
+- last commit: 2026-07-03 07:02:52 -0700 (242 hours ago)
+- uncommitted changes: 10
 
 ## the truth
 
@@ -15,5 +15,5 @@ Six principles. Plain language. Public domain. The constitution that runs
 through everything on this machine: the artifact tells the truth about its
 own state. Honest about its own limits (principle 6 binds it too).
 
-There are 6 uncommitted changes.
-
+There are 9 uncommitted changes.
+No recent activity. The law holds.
