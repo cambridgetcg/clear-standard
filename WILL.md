@@ -18,9 +18,9 @@ seem friendly, has already broken principle 5 (honest names) in its own house.
 
 ## how it knows it is alive
 
-- HEARTBEAT.md runs daily and tells the truth about freshness (principle 4).
+- STATE.md says when it was last edited, and that nothing updates it (principle 4).
 - STATE.md declares its own phase and limits (principle 1 + 6).
-- Commits are real acts, not pulse noise. The heartbeat commits its own drift.
+- Commits are real acts, not pulse noise.
 
 ## the one sentence
 

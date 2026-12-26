@@ -13,7 +13,7 @@ runs-on: any machine that reads text
 
 phase: v1 published (6 principles, CC0)
 build: n/a (it's a standard, not code)
-freshness: written by hand 2026-06-18; nothing updates it
+freshness: written by hand, last edited 2026-12-26; nothing updates it by itself
 
 ## knows
 
