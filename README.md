@@ -66,7 +66,7 @@ code for some common ways of breaking them — a failed read that becomes `0`, a
 value served as live, a decision shown with no reason. Each check is a hint: it names
 a principle and a place to look, and a person decides whether anything is wrong there.
 
-Its README lists the checks it has now and the principle each one maps to. A principle
+Its docs list the checks it has now and the principle each one maps to. A principle
 with no check, or a scan with no findings, is not a pass — principle 6 again.
 
 ## Use it
