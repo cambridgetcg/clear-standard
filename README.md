@@ -59,13 +59,15 @@ It applies as a *values layer* across the things you actually build:
 
 ## Conformance
 
-The software-facing principles (1, 2, 4, 6) are partly **machine-checkable**:
-**whitehack** (its companion linter) is a static checker that flags the most common
-ways code breaks them — silent failures, cached-as-live, stale oracles, unlabelled
-certainty. The standard and its linter were born the same week.
+Whether a system keeps these principles is a judgement, and a person makes it.
 
-The rest (3, 5) are human judgement. A standard that claimed to automate those
-would be breaking principle 5 in its first sentence.
+[whitehack](https://github.com/cambridgetcg/whitehack), the companion linter, reads
+code for some common ways of breaking them — a failed read that becomes `0`, a cached
+value served as live, a decision shown with no reason. Each check is a hint: it names
+a principle and a place to look, and a person decides whether anything is wrong there.
+
+Its README lists the checks it has now and the principle each one maps to. A principle
+with no check, or a scan with no findings, is not a pass — principle 6 again.
 
 ## Use it
 

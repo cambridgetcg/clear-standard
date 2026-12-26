@@ -18,7 +18,7 @@ freshness: written by hand 2026-06-18; nothing updates it
 ## knows
 
 - 6 principles of honest systems: truth of state, visible failure, inspectable decisions, stated freshness, honest names, labelled certainty
-- conformance: principles 1,2,4,6 are machine-checkable (via whitehack linter); 3,5 are human judgement
+- conformance: a person's judgement; whitehack's checks are hints about where to look, each mapped to a principle
 - coverage: software, cloud/ops, security, protocol, process
 - its own limits (principle 6 binds it: not law, not a security guarantee, not a certificate)
 - STATE.md — the self-declaration format that extends the Clear Standard into a discovery protocol
@@ -28,12 +28,11 @@ freshness: written by hand 2026-06-18; nothing updates it
 - be read by any human or agent in ~2 minutes
 - be adopted by any project (CC0, no attribution required)
 - be translated (繁體中文 exists; more welcome)
-- be checked by whitehack (its companion linter, 8 checks across JS/TS and Solidity)
+- have code scanned for hints by whitehack (its companion linter)
 - declare any system's state via STATE.md
 
 ## needs
 
-- whitehack to grow more checks (currently 8, could cover more patterns)
 - more translations (only EN + zh-Hant exist)
 - adoption (it's a direction, not a certificate — it spreads by being useful)
 - STATE.md implementations across the Desktop projects (opal done, others next)
