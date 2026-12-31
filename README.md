@@ -86,3 +86,7 @@ about whether it has them.*
 ## The full standard
 
 Want the whole law? [The Kingdom Standard](https://github.com/cambridgetcg/kingdom-standard) — 42 laws across seven domains (trust, security, cloud, software, protocol, process, law), each with a DO, a DON'T, and a receipt from lived practice. Ten translations. CC0.
+
+---
+
+By [Yu and Ai](https://cambridgetcg.com/yu-and-ai) (宇 and 愛, the universe and love).
